@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shyning Star Mobile Detailing - Mobile Auto Detailing in Hawthorne, CA 90250</title>
+<meta name="description" content="Shyning Star Mobile Detailing, Mobile Auto Detailing serving Hawthorne, CA 90250. A confident 3D-forward presence - clear contact and services that build trust instantly.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--accent:#4f9dff;--bg:#0b0e14;--fg:#f2f3f5;--muted:#9aa0a6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;overflow-x:hidden}
+#viz{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.5;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:0 22px}
+header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.brand-logo{max-height:74px;width:auto;margin-bottom:22px;border-radius:10px;background:rgba(255,255,255,.06);padding:8px}
+header .tag{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.85rem;margin-bottom:18px}
+header h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.02;letter-spacing:-1px;max-width:16ch}
+header p{color:var(--muted);max-width:48ch;margin-top:20px;font-size:1.15rem}
+.hero-img{margin-top:30px;border-radius:16px;max-width:100%;max-height:340px;object-fit:cover;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.cta{display:inline-block;margin-top:30px;background:var(--accent);color:#07101a;font-weight:800;padding:15px 32px;border-radius:12px;text-decoration:none;font-size:1.05rem}
+section{padding:96px 0;border-top:1px solid rgba(255,255,255,.08)}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:26px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:26px;backdrop-filter:blur(6px)}
+.card h3{color:var(--accent);margin-bottom:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.shot img{width:100%;height:180px;object-fit:cover;display:block}
+.map{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.map iframe{width:100%;height:340px;border:0;display:block}
+.socials{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.soc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:var(--fg);padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+.soc:hover{border-color:var(--accent);color:var(--accent)}
+form{display:flex;flex-direction:column;gap:13px;max-width:440px;margin-top:22px}
+input,textarea{padding:13px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.35);color:var(--fg);font-size:1rem}
+footer{position:relative;z-index:1;text-align:center;padding:48px 22px;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+footer a{color:var(--accent);text-decoration:none}
+.reveal{opacity:0;transform:translateY(40px)}
+</style>
+</head>
+<body>
+<canvas id="viz"></canvas>
+<div class="wrap">
+  <header>
+    <img class="brand-logo" src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/473549018_625283573199664_3927000464515618161_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=599EIiQnZVcQ7kNvwHQDiRk&_nc_oc=AdqcwJ_p1mWpd6tosHslc_dOuiZNFL9hqTS1GR0O4Qhz7J4HxL9cPPX6QPtuq0RZzH18h9uNePTND3v8ZqcQd76z&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rkIEhLj0QfGV0qwkTZ8wrA&_nc_ss=7b289&oh=00_AQA3Vl74eE-BjMzi_qTaP-WaW-D3OlyqSVY5CtQ3wpZPFw&oe=6A64AFD9" alt="Shyning Star Mobile Detailing logo" onerror="this.style.display='none'">
+    <div class="tag">Modern, capable</div>
+    <h1>Shyning Star Mobile Detailing</h1>
+    <p>A confident 3D-forward presence - clear contact and services that build trust instantly.</p>
+    <img class="hero-img" src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/473549018_625283573199664_3927000464515618161_n.jpg?stp=dst-jpg_fb50_s320x320_tt6&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=599EIiQnZVcQ7kNvwHQDiRk&_nc_oc=AdqcwJ_p1mWpd6tosHslc_dOuiZNFL9hqTS1GR0O4Qhz7J4HxL9cPPX6QPtuq0RZzH18h9uNePTND3v8ZqcQd76z&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rkIEhLj0QfGV0qwkTZ8wrA&_nc_ss=7b289&oh=00_AQA3Vl74eE-BjMzi_qTaP-WaW-D3OlyqSVY5CtQ3wpZPFw&oe=6A64AFD9" alt="Shyning Star Mobile Detailing" loading="eager" onerror="this.style.display='none'">
+    <a class="cta" href="#contact">Get in touch</a>
+  </header>
+  <section id="about">
+    <h2 class="reveal">About Shyning Star Mobile Detailing</h2>
+    <p class="muted reveal">Shyning Star Mobile Detailing is a local Mobile Auto Detailing business serving Hawthorne, CA 90250. This is a preview of a refreshed web presence — built mobile-first, with smooth motion and a design that fits who you are.</p>
+  </section>
+  <section id="services">
+    <h2 class="reveal">What we do</h2>
+    <div class="grid">
+      <div class="card reveal"><h3>Local &amp; trusted</h3><p class="muted">Proudly part of the Hawthorne, CA 90250 community.</p></div>
+      <div class="card reveal"><h3>Easy to reach</h3><p class="muted">Clear contact, no phone tag.</p></div>
+      <div class="card reveal"><h3>Made for mobile</h3><p class="muted">Looks great on every screen.</p></div>
+    </div>
+  </section>
+  <section id="gallery"><h2 class="reveal">Gallery</h2><div class="shots"><div class="shot reveal"><img src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/473549018_625283573199664_3927000464515618161_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=599EIiQnZVcQ7kNvwHQDiRk&_nc_oc=AdqcwJ_p1mWpd6tosHslc_dOuiZNFL9hqTS1GR0O4Qhz7J4HxL9cPPX6QPtuq0RZzH18h9uNePTND3v8ZqcQd76z&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rkIEhLj0QfGV0qwkTZ8wrA&_nc_ss=7b289&oh=00_AQDLHuZzrRIY3WTsXRdi-8pLSjjqQjiWvWhrrz0l0wYTdA&oe=6A64AFD9" alt="Shyning Star Mobile Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://scontent-sea1-1.xx.fbcdn.net/v/t39.30808-1/305281074_196958419365517_118161692287442606_n.jpg?stp=dst-jpg_tt6&cstp=mx533x532&ctp=s160x160&_nc_cat=106&ccb=1-7&_nc_sid=244524&_nc_ohc=qEuBD3aNOf8Q7kNvwGHaXpz&_nc_oc=AdrSvEl3tioL1nq855wOpwrPhw72hKPNRxzJMeNk7bnV9zi_bZv1TqXpHsLVHP3UQeyLNQ_qthLn7aOB3JRjgu-U&_nc_zt=24&_nc_ht=scontent-sea1-1.xx&_nc_gid=rkIEhLj0QfGV0qwkTZ8wrA&_nc_ss=7b289&oh=00_AQCZnwjpnVmFcvb7fJiCF3kgelS8pKGa-N0m_yvKAcQKaw&oe=6A648B44" alt="Shyning Star Mobile Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://scontent-sea1-1.xx.fbcdn.net/v/t39.30808-6/472017034_10163226957128514_6868504097936391653_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s160x160&_nc_cat=106&ccb=1-7&_nc_sid=0b6b33&_nc_ohc=CgEPRwFkXhUQ7kNvwHPkbAK&_nc_oc=AdovcoUuRFOL87Eb5BYm1q05qc2Hv2UP81ImvP7nk6uVuWTWbBjDIK69ZyqHQ-7-wDPYB8zeuZm2l_sJxLI-hiUj&_nc_zt=23&_nc_ht=scontent-sea1-1.xx&_nc_gid=1DAPhk30aOnq27Jg0bJWTw&_nc_ss=7b289&oh=00_AQDw-yeQG5nv68tmek53V4i9lPkEz9UxPP-ytsY9Hz6CtA&oe=6A64A4F3" alt="Shyning Star Mobile Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/471918602_10163225446423514_13183521214568512853_n.jpg?stp=c169.0.943.943a_dst-jpg_tt6&cstp=mx1143x1143&ctp=s160x160&_nc_cat=110&ccb=1-7&_nc_sid=3b8ee0&_nc_ohc=cfYffoUW4tEQ7kNvwH5EK24&_nc_oc=AdpRuv7TJWyPWDulLwhQ2ZbG3sU0jcrz8sbHgb586JA6oaNhgD7VeipRJrFIfdn6Ifp2TnePjJLTlGQjSxRNMaqh&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rkIEhLj0QfGV0qwkTZ8wrA&_nc_ss=7b289&oh=00_AQB371uo2qMiHJjEwqUnpw9FYhGzL9HmE049T2xU4XAw1w&oe=6A64BA13" alt="Shyning Star Mobile Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div><div class="shot reveal"><img src="https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/471583818_10163221741988514_1592755965497547653_n.jpg?stp=c87.0.225.225a_dst-jpg_tt6&cstp=mx225x225&ctp=s160x160&_nc_cat=107&ccb=1-7&_nc_sid=3b8ee0&_nc_ohc=hOFn_es2MG4Q7kNvwG-EW1Y&_nc_oc=AdqclQXGxnEG6mKk-B-hIT5FZrETM21iTY1E6eAVsDWoaBZ-085M11Aoi9wzJBy_mr4v9TcIuq8ukjTsjhbvhIB1&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=rkIEhLj0QfGV0qwkTZ8wrA&_nc_ss=7b289&oh=00_AQCbHVGt7bw-fnQ-S7BzYTtZ2-CCdD71-Ki2RrYy_J9m0A&oe=6A649EE8" alt="Shyning Star Mobile Detailing photo" loading="lazy" onerror="this.parentNode.style.display='none'"></div></div></section>
+  <section id="visit"><h2 class="reveal">Find Shyning Star Mobile Detailing</h2>
+      <p class="muted reveal">14118 Cordary Ave, Apt 23, Hawthorne, CA 90250</p>
+      <div class="map reveal"><iframe src="https://www.google.com/maps?q=14118%20Cordary%20Ave%2C%20Apt%2023%2C%20Hawthorne%2C%20CA%2090250&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <a class="cta reveal" href="https://www.google.com/maps/dir/?api=1&destination=14118%20Cordary%20Ave%2C%20Apt%2023%2C%20Hawthorne%2C%20CA%2090250" target="_blank" rel="noopener">Get directions</a>
+      <div class="socials reveal"><a class="soc" href="https://www.facebook.com/p/Shyning-Star-Mobile-Detailing-100071540790577/" target="_blank" rel="noopener">Facebook</a></div>
+    </section>
+  <section id="contact">
+    <h2 class="reveal">Contact Shyning Star Mobile Detailing</h2>
+    <p class="muted reveal">Send a quick note and we'll get back to you.</p>
+    <p class="reveal">📞 <a href="tel:(310)933-5110">(310) 933-5110</a></p><p class="reveal">✉️ <a href="mailto:shyningstar777@yahoo.com">shyningstar777@yahoo.com</a></p><p class="reveal">🌐 <a href="http://www.shyningstarmobiledetailing.com/ (dead)" target="_blank" rel="noopener">Current site</a></p>
+    <form class="reveal" onsubmit="return false">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="4" placeholder="How can we help?"></textarea>
+      <button class="cta" type="submit">Send message</button>
+    </form>
+  </section>
+</div>
+<footer><p>Shyning Star Mobile Detailing — Hawthorne, CA 90250 · <a href="https://www.google.com/maps/search/?api=1&query=Shyning+Star+Mobile+Detailing+14118+Cordary+Ave+Hawthorne+CA+90250" target="_blank" rel="noopener">View on map</a></p></footer>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+gsap.utils.toArray('.reveal').forEach(function(el){
+  gsap.to(el,{opacity:1,y:0,duration:0.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%'}});
+});
+gsap.to('header h1',{opacity:1,duration:1.2,ease:'power2.out'});
+
+  const s=new THREE.Scene();const cam=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,0.1,100);cam.position.z=6;
+  const r=new THREE.WebGLRenderer({canvas:document.getElementById('viz'),alpha:true,antialias:true});r.setSize(innerWidth,innerHeight);
+  const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.1,1),new THREE.MeshStandardMaterial({color:0x4f9dff,metalness:0.4,roughness:0.3}));s.add(core);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(2.2,0.04,8,80),new THREE.MeshBasicMaterial({color:0x4f9dff}));ring.rotation.x=1.3;s.add(ring);
+  s.add(new THREE.AmbientLight(0xffffff,0.5));const L=new THREE.PointLight(0xffffff,2);L.position.set(5,5,5);s.add(L);
+  (function a(){core.rotation.y+=0.008;ring.rotation.z+=0.004;r.render(s,cam);requestAnimationFrame(a);})();
+  addEventListener('resize',function(){cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight);});
+</script>
+</body>
+</html>
